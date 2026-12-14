@@ -21,7 +21,7 @@ client = genai.Client(api_key=api_key)
 
 try:
     # Select AI model
-    model = "gemini-3.8-flash"
+    model = "Gemma 4 31B"
 
     # Register Python tools with Gemini
     chat = client.chats.create(
